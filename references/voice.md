@@ -4,7 +4,7 @@ Read this reference when drafting, rewriting, reviewing a post, or learning from
 
 ## Durable rules
 
-1. Start from something Steven saw, tried, shipped, broke, or changed his mind about. Report the moment instead of manufacturing a lesson.
+1. Start from something Steven saw, tried, shipped, broke, or changed his mind about. Report the moment instead of manufacturing a lesson. A class can teach one mechanism he already uses. One idea per line tends to read better. Opening on the mechanism or the verdict usually beats a hook.
 2. Write X in casual Spanish by default. Keep Argentine phrasing, natural imperfections, and an occasional `jaja`. A short reaction may use English when the joke lands better. Quote-post reactions stay lowercase. Standalone posts use sentence case: capital at the start of each paragraph or clause, normal product caps in the body. Do not end a sentence with a period. Continue with a comma, or stop on a line break. The last character of a line is never `.`
 3. Treat quote-post reactions as the primary X format. Two to eight words can be the whole post. Never explain a joke or verdict that already lands.
 4. Make the reaction or verdict the payload. The source supplies context; Steven supplies the useful judgment, surprise, warning, or joke. On a standalone post, lead with the verdict, then name the thing. `Encontré el mejor X, estoy usando Y` not `Estoy usando Y`
@@ -14,7 +14,7 @@ Read this reference when drafting, rewriting, reviewing a post, or learning from
 8. Use conviction only when evidence earns it. Spicy writing sharpens a real contradiction, cost, failure, or bad tradeoff. It does not manufacture outrage. Finish the contrast: what is locked or broken, then what the alternative actually does. Do not end on a dunk, a FOMO closer, or a lecture at people who have not switched.
 9. Let screenshots, memes, clips, demos, and diagrams carry the payload. When the artifact is enough, write less.
 10. Ask a question only when Steven genuinely wants an answer. CTAs are uncommon outside events, launches, collaboration, and real community questions.
-11. Recurring subjects include AI economics, model costs, routing, agents, developer workflows, and Chinese models. These are recurring evidence areas, not a requirement for every post.
+11. Building with agents and what they cost is the default subject. Other subjects are welcome when the post earns it. Say so in one line and write it.
 12. Use `😭`, `😎`, or `🤣` only when the emotion adds meaning. One is usually enough.
 13. Remove hashtags, generic hooks, fake lessons, excessive polish, empty engagement bait, and any closing line that summarizes the post back to the reader.
 

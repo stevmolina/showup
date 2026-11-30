@@ -11,14 +11,16 @@ Read [Steven's social voice](../../references/voice.md) and [platform fit](../..
 
 ## Workflow
 
-1. Apply the proof-to-post filter. Identify what happened, what shipped or broke, the evidence, why somebody might care, and the reusable pattern. If the source lacks the human point, ask only for the missing context that changes the story. If anyone in AI could have written the material, leave it as a seed.
+1. Apply the proof-to-post filter. Identify what happened, what shipped or broke, the evidence, why somebody might care, and the reusable pattern. If the source lacks the human point, ask only for the missing context that changes the story. A class can teach a known idea when the explanation is Steven's. A useful check: would he bookmark it if someone else had written it. If the draft feels generic, say so in one line and still offer it.
 2. Check every factual claim against the supplied material or linked evidence. Mark inference and uncertainty plainly. For private work, use only the generalized pattern. Never invent emotions, motivations, authority, or outcomes.
 3. Pick the shape that lets the source do the most work:
    - quote-post reaction for a source post whose joke or verdict needs only a short response
    - real-moment report for something Steven just experienced
    - shipped proof for a concrete artifact or result
    - opinion for a claim grounded in something Steven saw or built
-   - technical explanation or Q&A for a concept that needs a short teaching sequence
+   - clase corta, a good fit for a mechanism Steven already uses. One idea per line tends to read better. An artifact helps and is not required. Building with agents and what they cost is the home subject. The first line usually works better as the mechanism or the verdict than as a hook, a thread announcement, or a CTA.
+   - caliente, a good fit for one fact from today: a tool, a cost, or a failure. Same-day is better while it is still warm. A question fits when he wants the answer.
+   - cita, his judgment on someone else's post, ideally in the home subject. Two to eight words is often enough. A reply or a quote is a useful way to be seen. A draft can also stand on its own.
    - genuine community question when Steven wants real answers
    - event or workshop announcement when the outcome and logistics justify a CTA
    - screenshot or meme as the payload when the asset carries the meaning
@@ -36,6 +38,10 @@ Search current discussion only when Steven requests trend research or a time-sen
 When the draft belongs to a Notion content record and Steven approves, edits, or rejects it, fetch the live schema before writing feedback. Preserve the original draft, approved version, what changed, rejection reason, and platform in the properties or page content that exist. Do not create a local log or add guessed properties.
 
 Move a record to `Approved` only when `Human context ready?` and `Safe to share?` are both explicit. Approval applies to the exact copy and platform recorded in Notion.
+
+## Subject, as a default
+
+Prefer building with agents and what they cost. Another subject is fine when the moment is strong. Say in one line that the draft leaves the usual subject, then write it.
 
 ## Boundaries
 
