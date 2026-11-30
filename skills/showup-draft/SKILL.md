@@ -23,7 +23,7 @@ Read [Steven's social voice](../../references/voice.md) and [platform fit](../..
    - cita, his judgment on someone else's post, ideally in the home subject. Two to eight words is often enough. A reply or a quote is a useful way to be seen. A draft can also stand on its own.
    - genuine community question when Steven wants real answers
    - event or workshop announcement when the outcome and logistics justify a CTA
-   - screenshot or meme as the payload when the asset carries the meaning
+   - screenshot or meme as the payload when the asset carries the meaning. Visuals are recommended often and never required; see [Visuals](../../references/platforms.md#visuals)
    - spicy mode, only when requested and supported by a real contradiction, cost, failure, or artifact
 4. Adapt the shape to each requested platform. Preserve the underlying story, not identical copy.
 5. Return one strong draft per requested platform. Give variants only when Steven asks or two approaches represent a real decision.
