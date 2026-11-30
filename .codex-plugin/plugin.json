@@ -1,6 +1,6 @@
 {
   "name": "showup",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Capture real work, draft personal content, publish approved posts, and learn from the results.",
   "author": {
     "name": "Steven Molina",
@@ -13,13 +13,13 @@
     "writing",
     "voice",
     "notion",
-    "typefully"
+    "buffer"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Show Up",
     "shortDescription": "Turn your work into posts that sound like you.",
-    "longDescription": "Runs a four-part personal content loop: capture evidence from real work, turn it into relatable drafts, move approved copy through Typefully, and review results without creating another task system.",
+    "longDescription": "Runs a four-part personal content loop: capture evidence from real work, turn it into relatable drafts, move approved copy through Buffer, and review results without creating another task system.",
     "developerName": "Steven Molina",
     "category": "Productivity",
     "websiteURL": "https://github.com/stevmolina/showup",
@@ -32,7 +32,7 @@
     "defaultPrompt": [
       "Capture the strongest content moment from today's work.",
       "Turn this build decision into a relatable post.",
-      "Save the approved draft to Typefully."
+      "Save the approved draft to Buffer."
     ]
   }
 }

@@ -45,7 +45,7 @@ Prefer building with agents and what they cost. Another subject is fine when the
 
 ## Boundaries
 
-- Drafting returns copy in chat. Save it to Notion or Typefully only when Steven requests that write.
+- Drafting returns copy in chat. Save it to Notion or Buffer only when Steven requests that write.
 - Plane and client work follow the private-material rules in the source reference.
 
 ## Done
