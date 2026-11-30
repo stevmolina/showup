@@ -4,7 +4,7 @@ Show Up is an Agent Plugin for turning real work into personal social content. I
 
 - `showup-capture` captures evidence and story material.
 - `showup-draft` turns grounded material into voice-aware drafts for X and LinkedIn.
-- `showup-publish` moves approved copy through Typefully.
+- `showup-publish` moves approved copy through Buffer.
 - `showup-review` reviews results and improves the content system.
 
 ## Which plugin owns what
