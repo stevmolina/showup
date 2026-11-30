@@ -17,8 +17,7 @@ Read [publishing operations](../../references/publishing.md). Read [Steven's soc
 1. Resolve the exact Typefully social set, account, and platform from live connected-account data.
 2. Preserve the approved copy. Make platform changes only when Steven requested adaptation or the destination requires one.
 3. Apply the authorization boundary in the publishing reference.
-   If a planned time has already passed when Steven approves scheduling, move that post to the next free slot the same day and say so in the report.
-4. Perform the requested write once. If the service rejects it, inspect the error and use a documented fallback only when the requested outcome permits that destination.
+4. If a planned time has already passed when Steven approves scheduling a batch, move that post to the next free slot the same day; his approval of the batch covers this move. Say the new time in the report. Then perform the requested write once. If the service rejects it, inspect the error and use a documented fallback only when the requested outcome permits that destination.
 5. Fetch or inspect the resulting item to verify account, content, status, and timing.
 6. When the post belongs to a Notion content record, fetch the live Content Inbox schema and record the verified Typefully item ID, review URL, platform, final approved copy, status, and scheduled or published time.
 

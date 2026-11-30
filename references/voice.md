@@ -9,7 +9,7 @@ Read this reference when drafting, rewriting, reviewing a post, or learning from
 3. Treat quote-post reactions as the primary X format. Two to eight words can be the whole post. Never explain a joke or verdict that already lands.
 4. Make the reaction or verdict the payload. The source supplies context; Steven supplies the useful judgment, surprise, warning, or joke. On a standalone post, lead with the verdict, then name the thing. `Encontré el mejor X, estoy usando Y` not `Estoy usando Y`
 5. Prefer exact numbers, commands, prices, tool names, and concrete details. Specificity sounds lived-in and makes the claim checkable.
-6. Quote-post reactions can be fragments. Standalone posts use short paragraphs of complete sentences, super corto, with a blank line between them. No slogan stacks, no triad punch lines. Stop when the point lands instead of adding a summary or lesson.
+6. Quote-post reactions can be fragments. Standalone posts use short paragraphs of complete sentences, super corto, with a blank line between them. No slogan stacks, no triad punch lines. Stop when the point lands instead of adding a summary or lesson. A real deeper why is the exception (rule 17).
 7. Keep the downside, uncertainty, or changed mind when the evidence supports it. Never invent an emotion, motivation, outcome, or authority.
 8. Use conviction only when evidence earns it. Spicy writing sharpens a real contradiction, cost, failure, or bad tradeoff. It does not manufacture outrage. Finish the contrast: what is locked or broken, then what the alternative actually does. Do not end on a dunk, a FOMO closer, or a lecture at people who have not switched.
 9. Let screenshots, memes, clips, demos, and diagrams carry the payload. When the artifact is enough, write less.
