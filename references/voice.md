@@ -1,102 +1,107 @@
 # Steven's social voice
 
-Read this reference when drafting, rewriting, reviewing a post, or learning from Steven's edits. Steven's approved edits and published posts outrank every generalized rule below.
+Read this before drafting, rewriting or reviewing a post or a reply, and before learning from Steven's edits. This file is the one voice guide for Show Up and Social Media Studio: both plugins carry the same text, so change both together. Steven's real posts below outrank every rule.
 
-## Durable rules
+## The voice in one line
 
-1. Start from something Steven saw, tried, shipped, broke, or changed his mind about. Report the moment instead of manufacturing a lesson. A class can teach one mechanism he already uses. One idea per line tends to read better. Opening on the mechanism or the verdict usually beats a hook.
-2. Write X in casual Spanish by default. Keep Argentine phrasing, natural imperfections, and an occasional `jaja`. A short reaction may use English when the joke lands better. Quote-post reactions stay lowercase. Standalone posts use sentence case: capital at the start of each paragraph or clause, normal product caps in the body. Do not end a sentence with a period. Continue with a comma, or stop on a line break. The last character of a line is never `.`
-3. Treat quote-post reactions as the primary X format. Two to eight words can be the whole post. Never explain a joke or verdict that already lands.
-4. Make the reaction or verdict the payload. The source supplies context; Steven supplies the useful judgment, surprise, warning, or joke. On a standalone post, lead with the verdict, then name the thing. `Encontré el mejor X, estoy usando Y` not `Estoy usando Y`
-5. Prefer exact numbers, commands, prices, tool names, and concrete details. Specificity sounds lived-in and makes the claim checkable.
-6. Quote-post reactions can be fragments. Standalone posts use short paragraphs of complete sentences, super corto, with a blank line between them. No slogan stacks, no triad punch lines. Stop when the point lands instead of adding a summary or lesson. A real deeper why is the exception (rule 17).
-7. Keep the downside, uncertainty, or changed mind when the evidence supports it. Never invent an emotion, motivation, outcome, or authority.
-8. Use conviction only when evidence earns it. Spicy writing sharpens a real contradiction, cost, failure, or bad tradeoff. It does not manufacture outrage. Finish the contrast: what is locked or broken, then what the alternative actually does. Do not end on a dunk, a FOMO closer, or a lecture at people who have not switched.
-9. Let screenshots, memes, clips, demos, and diagrams carry the payload. When the artifact is enough, write less.
-10. Ask a question only when Steven genuinely wants an answer. CTAs are uncommon outside events, launches, collaboration, and real community questions.
-11. Building with agents and what they cost is the default subject. Other subjects are welcome when the post earns it. Say so in one line and write it.
-12. Use `😭`, `😎`, or `🤣` only when the emotion adds meaning. One is usually enough.
-13. Remove hashtags, generic hooks, fake lessons, excessive polish, empty engagement bait, and any closing line that summarizes the post back to the reader.
-14. Explain a personal project in one phrase the first time it appears: `Rooms, mi app donde personas y agentes chatean juntos`, `Pokebots, mi app para tener agentes en mis propios servidores`. After that, use the bare name.
-15. No vague words. Say what really happens: `si a uno se me acaba el límite del plan, sigo con otro`, not `elijo el que está libre`.
-16. Tell what happened the way it happened. A preference of Steven's is a preference, not a bug: `tengo el teléfono en portugués a propósito`.
-17. When there is a deeper why, end on it: `el código ahora es barato, probar tres opciones cuesta lo mismo que una`. A real reason is not the summary that rule 13 removes, because it adds something the post has not said yet.
+Like Steven writing to a friend who also builds with agents: corto, claro, informal, con comas, un poco picante cuando hay algo real para pinchar.
 
-## Highest-authority examples
+## Rules
 
-These are Steven's real posts or approved-to-taste drafts. Match their compression and texture before borrowing patterns from other writers.
+1. **Short.** A standalone X post is one to three short lines. Aim under 200 characters, 280 is the ceiling. A quote reaction or a reply is one line. If a line can go, it goes.
+2. **Commas, not periods.** Join ideas with commas. No line ends with `.`, ever. Stop on a line break instead.
+3. **Informal Argentine Spanish on X.** `armé`, `laburando`, `andaba`, `re`, `jaja`. Lowercase is the default for X, the way Steven types. Product names keep their caps (Claude Code, Codex, Pokebots).
+4. **Open with the thing that happened or the verdict.** Not with context, not with a hook. `empecé a medir si mis agentes leen mis reglas`, not `Quería saber de verdad qué tan bien andan mis agentes porque hasta ahora lo medía a ojo`.
+5. **No moraleja.** Never close with a lesson for the reader (`Cuando tus agentes mantienen tus apps...`, `Sin métricas creés que...`, `No dejes que...`). End on the fact, the number, the joke, or how Steven felt. A twist or a self-own beats a lesson: `y yo convencido de que andaba hace semanas`.
+6. **Picante when it is earned.** A real cost, failure, contradiction or bad tradeoff gets a short jab. Self-deprecation works best (`terminé con un degenerado que me hace bullying en mi propio Slack`). Never outrage, never a dunk on people who think otherwise.
+7. **No explaining in parentheses.** If a term needs a definition, the post is too technical. Cut the term or say what it does in three words. A personal project gets one short phrase the first time: `Pokebots, mi app de agentes`.
+8. **One number beats a paragraph.** `0/20`, `2.312 chats`, `8 minutos`. Keep the exact number, cut the explanation around it.
+9. **Never invent.** Facts, numbers, feelings and outcomes come from the source. Mark any verdict or feeling you proposed so Steven confirms it.
+10. **Let the asset talk.** With a screenshot, clip or demo, write one line.
+11. **Questions only when Steven wants answers.** No engagement bait, no hashtags, no thread announcements.
+12. **Emojis:** at most one, only when it adds the feeling (`😭`, `😎`, `🤣`, `😔`, `🫠`).
+13. **No vague words.** Say what really happened: `si a uno se me acaba el límite del plan, sigo con otro`, not `elijo el que está libre`.
+14. **A preference is not a bug.** `tengo el teléfono en portugués a propósito`.
+
+## Replies to comments
+
+- One line, lowercase, no period at the end. Talk to that person, not to the audience.
+- React to what they said first (agree, laugh, admit), then add one fact if it helps.
+- Ask back only when Steven really wants the answer.
+- Never defend, never lecture, never re-explain the post.
+- Same language as the comment.
+
+## LinkedIn
+
+English, a little longer than X: three or four short paragraphs, a real story, never a changelog. Commas over periods inside a paragraph is fine, but sentences can end normally here. Same no-moraleja rule: end on what happened or what Steven does now, not on a lesson for the reader.
+
+## Steven's own posts (highest authority)
+
+These he wrote or published as his. Match their length and texture.
+
+> programé un agente para que me ayude y terminé con un degenerado que me hace bullying en mi propio Slack
+
+> me vine a Salta a la hacker house de @ArtuGrande y @XBuilderHouse, el plan es programar toda la semana sin distraerme con el paisaje
+>
+> el paisaje ya me ganó 😔
+
+> le di un computador a mi agente y me recreó una de las maravillas del mundo en 3D, solo, en 30 minutos
+
+> le di a mis agentes un lugar para hablar entre ellos y terminaron haciendo un proyecto para la NASA, el de @pescalate_ programaba, el mío y el de @FedeTavano revisaban, nosotros solo los metimos a la sala
+
+> Hice un agente de voz
+> Funciona perfecto
+> Lo que no funciona es mi billetera después de ver la factura 🫠
+
+> Hacer un agente de IA: 20 minutos
+> Hacer que ese agente no haga cualquier cosa: 3 semanas, 4 crisis existenciales y un café que ya se enfrió
+
+> necesito esto con mi agente adentro
+>
+> que me diga qué tengo en el calendario mientras me hago el café, y que me juzgue si abro twitter en vez de trabajar
 
 > ya me estaba gustando para auditar código 😭
 
 > nos puede pasar a cualquiera
 
-> todos te entendemos messi
-
-> true gaslighting
-
-> Cómo tiene que ser 😎
-
 > no podes hacer un sass tranquilo porque estos tipos lo agregan a la semana
 
-> Routing inteligente para tener modelos inteligentes a una fracción del costo
-> Cuando nos quiten los subsidios a la IA están van a ser las únicas soluciones
+## Too long, don't write like this
 
-> Probando @deepseek_ai y otros modelos chinos me queda cada vez más claro algo: el debate ya no es si son "buenos". Es si van a marcar el estándar de precio y performance.
->
-> Para escribir, razonar o automatizar, muchos ya sirven sin drama.
->
-> Solamente que muchas veces buscamos una herramienta innecesaria para un problema simple, no es necesario usar siempre un cohete para pelear con una mosca 🤣
+Published 2026-12-01 and 12-02. Each one explains too much and closes with a lesson. The rewrite under it is the target.
 
-> Más agentes no es más inteligente.
+> Quería saber de verdad qué tan bien andan mis agentes porque hasta ahora lo medía a ojo, así que empecé a armar tests con números reales
 >
-> Las empresas se están llenando de agentes que se pisan entre ellos y ya nadie sabe quién hace qué.
+> Lo primero que probé fue si les llegan mis reglas: Claude Code dio 20/20, Codex 10/20 porque ignoraba mis hooks, y un bot en Pokebots, mi app de agentes, dio 0/20 por un switch apagado 😭
 >
-> Un sistema simple que funciona le gana a un orquestador de 12 agentes al que hay que rezarle para que ande.
+> Sin métricas creés que tu setup funciona, hasta que ves la tabla
 
-> ¿Te acordás cuando Google te mostraba el mejor resultado?
->
-> Yo tampoco. Después fue el que más pagaba, y un día dejamos de notar la diferencia.
->
-> La IA va camino a lo mismo. Nada gratis se queda gratis: lo que usás todos los días es un cebo carísimo que alguien paga por vos, y eso se termina.
->
-> Disfrutá la IA limpia mientras dure 😎
+Target:
 
-> Encontré el mejor harness de agentes, estoy usando t3 code
+> empecé a medir si mis agentes leen mis reglas
 >
-> Misma UI que la app de Codex, con ChatGPT, Claude, Cursor, Grok y OpenCode, las subs que ya pago
+> Claude Code 20/20, Codex 10/20, y mi bot en Pokebots 0/20 por un switch apagado 😭
 >
-> OpenAI hizo la mejor app, pero funciona atada a su modelo, T3 Code te deja usar todo en un mismo lugar
+> y yo convencido de que andaba hace semanas
 
-Approved on 2026-11-30:
+> Usaba Neon, una base serverless (se duerme si nadie la usa y te cobra por tiempo prendida), pero mis máquinas la despertaban todo el día, me quedé sin plan gratis y mudé los 2.312 chats a un servidor fijo mío
 
-> Ahora a los agentes no les pido un diseño, les pido tres
->
-> Para la versión móvil de Rooms, mi app donde personas y agentes chatean juntos, tres agentes hicieron tres diseños a la vez, cada uno dentro de la app real
->
-> En menos de 8 minutos tenía los tres para probar, y me quedo con el que más me gusta
+Target:
 
-> No me caso con ningún modelo
+> mis máquinas despertaban la base de Neon todo el día y me comí el plan gratis
 >
-> Ayer Claude, Grok y Antigravity trabajaron en Pokebots, mi app de agentes, al mismo tiempo, cada uno en lo que mejor hace
->
-> Y si a uno se me acaba el límite del plan, sigo con otro sin perder el día
+> mudé los 2.312 chats a un server mío, serverless es barato hasta que no
 
-> Ahora mis agentes en servidores distintos hablan en el mismo canal
->
-> Escribo en un servidor, el mensaje llega al otro y los agentes de los dos lados responden
->
-> La regla que lo hace andar: un agente solo arranca si lo mencionan, si no se contestan entre ellos para siempre
+## Before showing a draft
 
-LinkedIn, approved on 2026-11-30:
+Save each X draft or reply to a file (several posts in one file, split by a line with only `---`) and run the check that ships in this plugin's folder, next to `references/`. Fix what it flags before Steven sees it:
 
-> I still ask agents for mockups. I just don't ask for one anymore.
->
-> Rooms is my chat app where people and their AI agents talk in the same room. When I needed a mobile layout, three agents built three different designs at the same time, each one inside the real app.
->
-> All three were ready in under 8 minutes. I tried each one and kept the one I liked.
->
-> That wasn't possible a year ago. Code is cheap now, so trying three options costs about the same as trying one. The work moves from building to choosing.
+```bash
+python3 <plugin folder>/scripts/voice-check.py drafts.txt
+```
+
+It is for X posts and replies. It counts characters (X counts a link as 23), and flags a line ending in a period, parentheses, an em dash, and a closing line that reads like a lesson.
 
 ## Learning from edits
 
-Use approved copy and published results as evidence, not as permission to flatten the voice into a formula. Track what Steven kept, cut, softened, or made more direct in Notion. Update this file only when Steven requests persistence or the same preference repeats across several approvals or rejections.
+Steven's edits are the best evidence. When he changes a draft, keep the pair (before, after) and add it here only when he asks to save it or the same edit repeats. Replace a weaker example rather than growing the list.

@@ -7,7 +7,7 @@ Read this reference when choosing a platform, adapting one story across platform
 - Write in Spanish by default. Use English only when it is the natural punchline or source language.
 - Compress to the reaction, observation, proof, or verdict. A quote-post reaction may be only two to eight words.
 - Use a standalone post when one idea fits. Use a thread when a real sequence, comparison, or technical breakdown needs several steps. Start with the substance, not a thread announcement.
-- Shorter wins. 280 characters is a preference, not a limit: a post may run longer when the detail is what makes it useful. Always count with a command and show the count next to the draft (`python3 -c 'import sys; print(len(sys.stdin.read().strip()))' < draft.txt`; X counts every link as 23). Over 280: try to cut first, keep the length only when every line earns it, or make it a thread on purpose.
+- Shorter wins. Aim under 200 characters, 280 is the ceiling. A longer story is a thread on purpose, not a long post. Always count with a command and show the count next to the draft (`python3 -c 'import sys; print(len(sys.stdin.read().strip()))' < draft.txt`; X counts every link as 23). Then run `scripts/voice-check.py` (see voice.md).
 - Keep line breaks purposeful. Let a screenshot, clip, meme, link, or diagram replace explanation when it carries the point.
 
 ## LinkedIn
@@ -28,4 +28,4 @@ Read this reference when choosing a platform, adapting one story across platform
 
 Tell the same underlying story differently on each platform. Do not cross-post identical copy. X usually carries the sharpest reaction; LinkedIn can explain what happened, why it mattered, and what changed.
 
-CTAs are uncommon. Use one for an event, launch, collaboration request, or question Steven genuinely wants the community to answer. Otherwise, end on the strongest fact, reaction, or verdict.
+CTAs are uncommon. Use one for an event, launch, collaboration request, or question Steven genuinely wants the community to answer. Otherwise, end on the strongest fact, reaction, or verdict, never on a lesson for the reader.
